@@ -1,0 +1,71 @@
+/* Product Card Styles */
+.product-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.product-image {
+    width: 100%;
+    height: 16rem;
+    object-fit: cover;
+}
+
+.product-content {
+    padding: 1rem;
+}
+
+.product-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+}
+
+.product-brand {
+    color: #6b7280;
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
+}
+
+.product-price-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.product-prices {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.product-price-current {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: #111827;
+}
+
+.product-price-original {
+    font-size: 0.875rem;
+    color: #6b7280;
+    text-decoration: line-through;
+}
+
+.add-to-cart-btn {
+    background-color: #000;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.15s ease;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #374151;
+}
